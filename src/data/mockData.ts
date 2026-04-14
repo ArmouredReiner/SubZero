@@ -1,0 +1,77 @@
+import { Subscription } from "@/lib/types";
+import { format, addDays } from "date-fns";
+
+const today = new Date();
+
+export const sampleSubscriptions: Subscription[] = [
+  {
+    id: "1",
+    name: "Spotify Premium",
+    price: 11.99,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 12), "yyyy-MM-dd"),
+    category: "entertainment",
+    createdAt: format(addDays(today, -60), "yyyy-MM-dd"),
+    cancelLink: "https://www.spotify.com/account/subscription/",
+  },
+  {
+    id: "2",
+    name: "YouTube Premium",
+    price: 16.99,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 8), "yyyy-MM-dd"),
+    category: "entertainment",
+    createdAt: format(addDays(today, -120), "yyyy-MM-dd"),
+    cancelLink: "https://www.youtube.com/paid_memberships",
+  },
+  {
+    id: "3",
+    name: "Netflix Standard",
+    price: 18.99,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 22), "yyyy-MM-dd"),
+    category: "entertainment",
+    createdAt: format(addDays(today, -200), "yyyy-MM-dd"),
+    cancelLink: "https://www.netflix.com/cancelplan",
+  },
+  {
+    id: "4",
+    name: "Adobe Creative Cloud",
+    price: 59.99,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 5), "yyyy-MM-dd"),
+    category: "productivity",
+    createdAt: format(addDays(today, -300), "yyyy-MM-dd"),
+    cancelLink: "https://account.adobe.com/plans",
+  },
+  {
+    id: "5",
+    name: "iCloud+ 200GB",
+    price: 2.99,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 18), "yyyy-MM-dd"),
+    category: "utilities",
+    createdAt: format(addDays(today, -150), "yyyy-MM-dd"),
+    cancelLink: "https://apps.apple.com/account/subscriptions",
+  },
+  {
+    id: "6",
+    name: "NYT Digital",
+    price: 4.00,
+    billingCycle: "weekly",
+    nextPaymentDate: format(addDays(today, 3), "yyyy-MM-dd"),
+    category: "news",
+    createdAt: format(addDays(today, -90), "yyyy-MM-dd"),
+    cancelLink: "https://myaccount.nytimes.com/membercenter/account.html",
+  },
+  {
+    id: "7",
+    name: "Gym Membership",
+    price: 45.00,
+    billingCycle: "monthly",
+    nextPaymentDate: format(addDays(today, 15), "yyyy-MM-dd"),
+    category: "fitness",
+    createdAt: format(addDays(today, -45), "yyyy-MM-dd"),
+    cancelLink: "",
+  },
+];
